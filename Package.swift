@@ -16,8 +16,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BanubaDesignSystem",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaDesignSystem/0.54.5-beta.5/BanubaDesignSystem-0.54.5-beta.5.xcframework.zip",
-      checksum: "dea0fbaafba9855a0562847431d1d1888764fe4bed9ec5fa91b074308603ef5c"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaDesignSystem/1.0.5/BanubaDesignSystem-1.0.5.xcframework.zip",
+      checksum: "857b635f0adf62a3fa4863f17845944a677d1393164f9faa1cba9406febabd1f"
     )
   ]
 )
